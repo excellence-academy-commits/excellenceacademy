@@ -42,16 +42,16 @@
                     },
                     colors: {
                         navy: {
-                            950: '#04122B',
-                            900: '#071E46',
-                            800: '#0B2B63',
+                            950: '#263F59',
+                            900: '#345A78',
+                            800: '#47799A',
                         },
                         royal: {
-                            700: '#04122B',
-                            600: '#071E46',
-                            500: '#0B2B63',
-                            400: '#1D4ED8',
-                            300: '#60A5FA',
+                            700: '#263F59',
+                            600: '#345A78',
+                            500: '#47799A',
+                            400: '#6B93B2',
+                            300: '#91B2C9',
                         }
                     }
                 }
@@ -67,7 +67,7 @@
         }
         body {
             background-color: #FFFFFF;
-            color: #04122B;
+            color: #263F59;
             overflow-x: hidden;
             width: 100%;
         }
@@ -79,8 +79,8 @@
         .blueprint-grid-dark {
             background-size: 48px 48px;
             background-image: 
-                linear-gradient(to right, rgba(37, 99, 235, 0.16) 1px, transparent 1px),
-                linear-gradient(to bottom, rgba(37, 99, 235, 0.16) 1px, transparent 1px);
+                linear-gradient(to right, rgba(107, 147, 178, 0.16) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(107, 147, 178, 0.16) 1px, transparent 1px);
         }
 
         .blueprint-grid-light {
@@ -123,13 +123,13 @@
         }
 
         .glow-btn-cyan-blue {
-            background: linear-gradient(135deg, #04122B 0%, #071E46 55%, #0B2B63 100%);
+            background: linear-gradient(135deg, #263F59 0%, #345A78 55%, #47799A 100%);
             color: #FFFFFF;
-            border: 1.5px solid #1D4ED8;
-            box-shadow: 0 10px 25px -5px rgba(4, 18, 43, 0.55), 0 0 18px rgba(29, 78, 216, 0.35);
+            border: 1.5px solid #6B93B2;
+            box-shadow: 0 10px 25px -5px rgba(4, 18, 43, 0.55), 0 0 18px rgba(107, 147, 178, 0.35);
         }
         .glow-btn-cyan-blue:hover {
-            box-shadow: 0 14px 35px -5px rgba(4, 18, 43, 0.75), 0 0 28px rgba(29, 78, 216, 0.6);
+            box-shadow: 0 14px 35px -5px rgba(4, 18, 43, 0.75), 0 0 28px rgba(107, 147, 178, 0.6);
             transform: translateY(-2px);
         }
 
@@ -146,19 +146,19 @@
 
         .glow-btn-outline-blue {
             position: relative;
-            border: 2px solid #071E46;
+            border: 2px solid #345A78;
             border-radius: 50px;
             background: rgba(255, 255, 255, 0.96);
-            color: #04122B;
+            color: #263F59;
             transition: all 0.3s ease-in-out;
             box-shadow: 0 0 12px rgba(7, 30, 70, 0.18);
         }
         .glow-btn-outline-blue:hover,
         .glow-btn-outline-blue:focus-visible {
             color: #FFFFFF;
-            background: #071E46;
-            border-color: #0B2B63;
-            box-shadow: 0 0 15px rgba(11, 43, 99, 0.7), 0 0 35px rgba(29, 78, 216, 0.45);
+            background: #345A78;
+            border-color: #47799A;
+            box-shadow: 0 0 15px rgba(11, 43, 99, 0.7), 0 0 35px rgba(107, 147, 178, 0.45);
         }
         .glow-btn-outline-blue:hover svg,
         .glow-btn-outline-blue:hover i {
@@ -174,8 +174,8 @@
         }
         .glow-card:hover {
             transform: translateY(-5px);
-            border-color: #0B2B63;
-            box-shadow: 0 20px 45px -12px rgba(4, 18, 43, 0.2), 0 0 22px rgba(29, 78, 216, 0.2);
+            border-color: #47799A;
+            box-shadow: 0 20px 45px -12px rgba(4, 18, 43, 0.2), 0 0 22px rgba(107, 147, 178, 0.2);
         }
 
         /* =========================================================
@@ -220,7 +220,7 @@
             top: 0;
             right: 0;
             height: 3px;
-            background: linear-gradient(90deg, #04122B, #071E46, #0B2B63, #1D4ED8);
+            background: linear-gradient(90deg, #263F59, #345A78, #47799A, #6B93B2);
             box-shadow: 0 0 10px rgba(7, 30, 70, 0.65);
             z-index: 100;
             width: 0%;
@@ -229,9 +229,9 @@
 
         /* نبض زر تشغيل الفيديو التعريفي */
         @keyframes vslPulse {
-            0% { box-shadow: 0 0 0 0 rgba(11, 43, 99, 0.85), 0 0 30px rgba(29, 78, 216, 0.7); }
-            70% { box-shadow: 0 0 0 22px rgba(11, 43, 99, 0), 0 0 45px rgba(29, 78, 216, 0.35); }
-            100% { box-shadow: 0 0 0 0 rgba(11, 43, 99, 0), 0 0 30px rgba(29, 78, 216, 0.7); }
+            0% { box-shadow: 0 0 0 0 rgba(11, 43, 99, 0.85), 0 0 30px rgba(107, 147, 178, 0.7); }
+            70% { box-shadow: 0 0 0 22px rgba(11, 43, 99, 0), 0 0 45px rgba(107, 147, 178, 0.35); }
+            100% { box-shadow: 0 0 0 0 rgba(11, 43, 99, 0), 0 0 30px rgba(107, 147, 178, 0.7); }
         }
         .vsl-play-btn {
             animation: vslPulse 2.2s infinite;
@@ -253,13 +253,13 @@
         }
         .chrono-card-clean:hover {
             transform: translateY(-2px);
-            border-color: #0B2B63;
+            border-color: #47799A;
             box-shadow: 0 12px 28px -8px rgba(7, 30, 70, 0.22);
         }
 
         .chrono-seconds-clean {
-            background: linear-gradient(160deg, #071E46 0%, #04122B 100%);
-            border: 1.5px solid #1D4ED8;
+            background: linear-gradient(160deg, #345A78 0%, #263F59 100%);
+            border: 1.5px solid #6B93B2;
             box-shadow: 0 12px 30px -8px rgba(4, 18, 43, 0.45), inset 0 1px 0 rgba(96, 165, 250, 0.25);
         }
 
@@ -294,7 +294,7 @@
             width: 100%;
             height: 0%;
             border-radius: 9999px;
-            background: linear-gradient(180deg, #04122B 0%, #071E46 55%, #1D4ED8 100%);
+            background: linear-gradient(180deg, #263F59 0%, #345A78 55%, #6B93B2 100%);
             box-shadow: 0 0 12px rgba(7, 30, 70, 0.65);
             transition: height 0.12s ease-out;
         }
@@ -304,17 +304,129 @@
             transition: all 0.35s cubic-bezier(0.22, 1, 0.36, 1);
         }
         .pipe-item-passed .pipe-node {
-            background: linear-gradient(135deg, #04122B, #0B2B63) !important;
+            background: linear-gradient(135deg, #263F59, #47799A) !important;
             color: #FFFFFF !important;
-            border-color: #1D4ED8 !important;
+            border-color: #6B93B2 !important;
             box-shadow: 0 0 0 4px rgba(7, 30, 70, 0.2), 0 4px 12px rgba(4, 18, 43, 0.4);
             transform: scale(1.08);
         }
         .pipe-item-passed {
-            border-color: #0B2B63 !important;
+            border-color: #47799A !important;
             background-color: rgba(239, 246, 255, 0.95) !important;
         }
-    </style>
+        /* =========================================
+   SOFT BLUE THEME — EXCELLENCE ACADEMY
+   ========================================= */
+
+/* ألوان النصوص */
+.text-royal-700,
+.text-royal-600 {
+    color: #345A7A !important;
+}
+
+.text-royal-500 {
+    color: #47799E !important;
+}
+
+.text-royal-400 {
+    color: #6B9ABD !important;
+}
+
+/* خلفيات الأزرار والعناصر */
+.bg-royal-700,
+.bg-royal-600 {
+    background-color: #345A7A !important;
+}
+
+.bg-royal-500 {
+    background-color: #47799E !important;
+}
+
+.bg-navy-950 {
+    background-color: #263F59 !important;
+}
+
+.bg-navy-900 {
+    background-color: #345A7A !important;
+}
+
+.bg-navy-800 {
+    background-color: #47799E !important;
+}
+
+/* الحدود */
+.border-royal-500,
+.border-royal-400 {
+    border-color: #6B9ABD !important;
+}
+
+/* تخفيف توهج الأزرار */
+.glow-btn-cyan-blue {
+    background: linear-gradient(
+        135deg,
+        #263F59 0%,
+        #345A7A 55%,
+        #47799E 100%
+    ) !important;
+
+    border: 1.5px solid #6B9ABD !important;
+
+    box-shadow: 0 6px 18px rgba(38, 63, 89, 0.18) !important;
+}
+
+.glow-btn-cyan-blue:hover {
+    box-shadow: 0 8px 22px rgba(38, 63, 89, 0.25) !important;
+}
+
+/* تخفيف توهج البطاقات */
+.glow-card:hover {
+    border-color: #A3C2D9 !important;
+    box-shadow: 0 12px 30px rgba(38, 63, 89, 0.10) !important;
+}
+
+/* تخفيف خلفيات الأقسام */
+.blueprint-grid-dark {
+    background-image:
+        linear-gradient(to right, rgba(71, 121, 158, 0.07) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(71, 121, 158, 0.07) 1px, transparent 1px);
+}
+
+/* تخفيف شريط التقدم */
+#scrollProgress {
+    background: linear-gradient(
+        90deg,
+        #263F59,
+        #47799E,
+        #A3C2D9
+    ) !important;
+
+    box-shadow: none !important;
+}
+
+/* تخفيف الظلال */
+.chrono-card-clean:hover {
+    border-color: #6B9ABD !important;
+    box-shadow: 0 8px 20px rgba(38, 63, 89, 0.12) !important;
+}
+    
+/* ===== Soft blue refinement ===== */
+:root {
+  --ea-soft-blue: #6B93B2;
+  --ea-soft-blue-light: #91B2C9;
+  --ea-soft-navy: #263F59;
+}
+.text-blue-400, .text-blue-500, .text-blue-600,
+.text-sky-400, .text-sky-500, .text-sky-600,
+.text-royal-400 { color: var(--ea-soft-blue) !important; }
+.bg-blue-500, .bg-blue-600, .bg-blue-700,
+.bg-sky-500, .bg-sky-600, .bg-royal-500,
+.bg-royal-600 { background-color: var(--ea-soft-blue) !important; }
+.border-blue-400, .border-blue-500, .border-blue-600,
+.border-sky-400, .border-sky-500, .border-royal-400 {
+  border-color: rgba(107,147,178,.45) !important;
+}
+
+</style>
 </head>
 <body class="antialiased bg-white text-navy-950 selection:bg-royal-500 selection:text-white">
 
@@ -329,12 +441,6 @@
             
             <!-- الهوية المؤسسية -->
             <a href="#" class="flex items-center gap-2.5 sm:gap-3.5 shrink-0 group">
-                <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-2xl bg-navy-950 border border-blue-200 flex items-center justify-center text-royal-400 shadow-md shrink-0 overflow-hidden group-hover:scale-105 transition-transform">
-                    <img src="logo.png.png"
-                         onerror="this.onerror=null;this.src='https://placehold.co/120x120/04122B/38BDF8?text=EA';"
-                         alt="شعار أكاديمية إكسيلانس"
-                         class="w-full h-full object-cover">
-                </div>
                 <div class="flex flex-col text-right">
                     <span class="font-en text-[11px] sm:text-xs font-extrabold tracking-wider uppercase leading-tight">
                         <span class="text-navy-950">EXCELLENCE</span> <span class="text-royal-500">ACADEMY</span>
@@ -446,7 +552,7 @@
                             <div class="relative w-20 h-20 sm:w-28 sm:h-28 flex items-center justify-center">
                                 <svg class="w-full h-full" viewBox="0 0 100 100">
                                     <circle cx="50" cy="50" r="42" fill="none" stroke="#F0F9FF" stroke-width="6" />
-                                    <circle id="ring-days" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#0284C7" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
+                                    <circle id="ring-days" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#6E9FB8" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
                                 </svg>
                                 <div class="absolute inset-0 flex flex-col items-center justify-center">
                                     <span id="cd-days" class="font-en text-xl sm:text-3xl font-extrabold text-navy-950">00</span>
@@ -461,7 +567,7 @@
                             <div class="relative w-20 h-20 sm:w-28 sm:h-28 flex items-center justify-center">
                                 <svg class="w-full h-full" viewBox="0 0 100 100">
                                     <circle cx="50" cy="50" r="42" fill="none" stroke="#F0F9FF" stroke-width="6" />
-                                    <circle id="ring-hours" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#0284C7" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
+                                    <circle id="ring-hours" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#6E9FB8" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
                                 </svg>
                                 <div class="absolute inset-0 flex flex-col items-center justify-center">
                                     <span id="cd-hours" class="font-en text-xl sm:text-3xl font-extrabold text-navy-950">00</span>
@@ -476,7 +582,7 @@
                             <div class="relative w-20 h-20 sm:w-28 sm:h-28 flex items-center justify-center">
                                 <svg class="w-full h-full" viewBox="0 0 100 100">
                                     <circle cx="50" cy="50" r="42" fill="none" stroke="#F0F9FF" stroke-width="6" />
-                                    <circle id="ring-minutes" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#0EA5E9" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
+                                    <circle id="ring-minutes" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#78A9BF" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
                                 </svg>
                                 <div class="absolute inset-0 flex flex-col items-center justify-center">
                                     <span id="cd-minutes" class="font-en text-xl sm:text-3xl font-extrabold text-navy-950">00</span>
@@ -491,7 +597,7 @@
                             <div class="relative w-20 h-20 sm:w-28 sm:h-28 flex items-center justify-center">
                                 <svg class="w-full h-full" viewBox="0 0 100 100">
                                     <circle cx="50" cy="50" r="42" fill="none" stroke="rgba(56,189,248,0.2)" stroke-width="6" />
-                                    <circle id="ring-seconds" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#38BDF8" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
+                                    <circle id="ring-seconds" class="chrono-ring" cx="50" cy="50" r="42" fill="none" stroke="#8AB6C9" stroke-width="6" stroke-linecap="round" stroke-dasharray="263.89" stroke-dashoffset="0" />
                                 </svg>
                                 <div class="absolute inset-0 flex flex-col items-center justify-center">
                                     <span id="cd-seconds" class="font-en text-xl sm:text-3xl font-extrabold text-white">00</span>
@@ -1243,7 +1349,7 @@
 
                 <!-- زر الانضمام إلى مجموعة الواتساب باللون الأخضر -->
                 <div class="p-4 rounded-2xl bg-emerald-50/80 border border-emerald-200">
-                    <a id="whatsappGroupLink" href="https://chat.whatsapp.com/Ew3Xcs02lnFJwzQjHEvuQS?s=cl&p=a&iam=2" target="_blank" rel="noopener noreferrer"
+                    <a id="whatsappGroupLink" href="https://chat.whatsapp.com/JhV1aPzB1jUHeF3p0pp1W0?s=cl&p=i&iam=2" target="_blank" rel="noopener noreferrer"
                         class="glow-btn glow-btn-whatsapp w-full font-bold text-xs sm:text-base py-3.5 sm:py-4 px-5 flex items-center justify-center gap-2.5">
                         <svg class="w-5 h-5 shrink-0" viewBox="0 0 24 24" fill="currentColor">
                             <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12s5.373 12 12 12 12-5.373 12-12-5.373-12-12-12zm.029 18.88c-1.161 0-2.305-.292-3.318-.844l-3.677.964.984-3.595c-.607-1.052-.927-2.246-.926-3.468.001-3.825 3.113-6.937 6.937-6.937 1.856.001 3.598.723 4.907 2.034 1.31 1.311 2.031 3.054 2.03 4.908-.001 3.825-3.113 6.938-6.937 6.938z"/>
@@ -1600,13 +1706,13 @@
             const ctx = canvas.getContext('2d');
 
             const bgGrad = ctx.createLinearGradient(0, 0, canvas.width, canvas.height);
-            bgGrad.addColorStop(0, '#04122B');
-            bgGrad.addColorStop(0.5, '#071E46');
-            bgGrad.addColorStop(1, '#04122B');
+            bgGrad.addColorStop(0, '#263F59');
+            bgGrad.addColorStop(0.5, '#345A78');
+            bgGrad.addColorStop(1, '#263F59');
             ctx.fillStyle = bgGrad;
             ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-            ctx.strokeStyle = 'rgba(56, 189, 248, 0.1)';
+            ctx.strokeStyle = 'rgba(138, 182, 201, 0.1)';
             ctx.lineWidth = 1;
             for (let x = 0; x < canvas.width; x += 45) {
                 ctx.beginPath();
@@ -1622,11 +1728,11 @@
             }
 
             drawRoundedRect(ctx, 28, 28, canvas.width - 56, canvas.height - 56, 32);
-            ctx.strokeStyle = '#38BDF8';
+            ctx.strokeStyle = '#8AB6C9';
             ctx.lineWidth = 3;
             ctx.stroke();
 
-            ctx.fillStyle = '#38BDF8';
+            ctx.fillStyle = '#8AB6C9';
             ctx.font = 'bold 20px "Plus Jakarta Sans", sans-serif';
             ctx.textAlign = 'left';
             ctx.fillText('EXCELLENCE ACADEMY • VIP PASS', 64, 88);
@@ -1654,7 +1760,7 @@
             drawRoundedRect(ctx, 140, 275, canvas.width - 280, 125, 24);
             ctx.fillStyle = 'rgba(14, 165, 233, 0.14)';
             ctx.fill();
-            ctx.strokeStyle = 'rgba(56, 189, 248, 0.5)';
+            ctx.strokeStyle = 'rgba(138, 182, 201, 0.5)';
             ctx.lineWidth = 2;
             ctx.stroke();
 
@@ -1672,7 +1778,7 @@
             ctx.fillText('تقديم المدرب: أحمد رجوح', canvas.width - 74, 470);
             ctx.fillText('الموعد: الأربعاء 2 ديسمبر 2026 — 18:30 (الجزائر)', canvas.width - 74, 515);
 
-            ctx.fillStyle = '#38BDF8';
+            ctx.fillStyle = '#8AB6C9';
             ctx.font = 'bold 26px "Plus Jakarta Sans", sans-serif';
             ctx.textAlign = 'left';
             ctx.fillText(`#${currentTicketCode}`, 74, 515);
